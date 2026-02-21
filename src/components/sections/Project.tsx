@@ -51,7 +51,7 @@ const categories: Category[] = [
           "PowerPoint presentation on innovation.",
         fileUrl: "files/innovation-presentation.pptx",
       },
-      {
+      { 
         title: "Technology Innovation Abstract",
         description:
           "Abstract in Kiswahili, English and one indigenous language.",
